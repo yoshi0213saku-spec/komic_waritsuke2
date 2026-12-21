@@ -132,7 +132,7 @@ const seq=[],seqW=[],seqPg=[],audio={};
 for(let i=1;i<=PAGES;i++){seq.push(`images/p${i}-1.jpg`,`images/p${i}-2.jpg`);seqW.push(`images/p${i}-1w.jpg`,`images/p${i}-2w.jpg`);seqPg.push(i,i);audio[i]=`audio/page${i}.mp3`}
 
 // 縦持ち（1ページずつ表示）のとき、音声のどこまで進んだら右半分→左半分へめくるか（0.5＝半分）
-const HALF={1:.66,2:.6,3:.41,4:.29,5:.69};
+const HALF={1:.67,2:.57,3:.39,4:.31,5:.68};
 
 const $=s=>document.querySelector(s);
 const rtl=true; // 右開き
