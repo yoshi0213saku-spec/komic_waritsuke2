@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>谷の割付状 ― ふるさと絵草紙屋</title>
+<!-- リンクを貼ったときに出る絵と説明 -->
+<meta name="description" content="朗読帖『谷の割付状』を、音声つきのコミックにしています。表紙を押すと、声に合わせてページがめくれます。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ふるさと絵草紙屋">
+<meta property="og:title" content="谷の割付状 ― 天保の名主ものがたり（音声つきコミック）">
+<meta property="og:description" content="朗読帖『谷の割付状』を、音声つきのコミックにしています。表紙を押すと、声に合わせてページがめくれます。">
+<meta property="og:url" content="https://yoshi0213saku-spec.github.io/komic_hondana/wari.html">
+<meta property="og:image" content="https://yoshi0213saku-spec.github.io/komic_hondana/ogp.jpg">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="コミックのシリーズ『谷の割付状』の目次のページです。江戸の貸本屋の店の中のような木の棚に、第一話から第五話の表紙が並び、できた話は押すと音声つきコミックが開き、まだの話は準備中の和本として並びます。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#1c1510;--wood:#6e4a2c;--wood2:#8c6239;--dark:#3a2616;--ai:#22335a;--paper:#efe6d2;--ink:#2a211a;--shu:#b8432c;--gold:#e2b765}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--night);color:var(--paper);font:16px/1.7 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+/* 上：シリーズの表紙と紹介 */
+.top{background:radial-gradient(110% 80% at 30% 100%,rgba(255,170,80,.25),transparent 60%),linear-gradient(180deg,#2a1d14,#3b2a1c);padding:0 0 30px}
+.roof{height:30px;background:repeating-linear-gradient(90deg,#2b2a2a 0 26px,#3a3938 26px 30px);border-bottom:8px solid var(--dark)}
+.back{display:inline-flex;align-items:center;min-height:44px;margin:14px 0 0;padding:0 18px;border:1px solid #5a4630;border-radius:24px;text-decoration:none;font-size:15px;background:rgba(0,0,0,.25)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left))}
+.intro{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);column-gap:32px;row-gap:0;margin-top:22px}
+.intro img{grid-row:span 2}
+.intro>div{align-self:end}
+.intro p.desc{grid-column:2;align-self:start}
+.intro img{width:100%;aspect-ratio:1050/1490;object-fit:cover;display:block;border-radius:2px 6px 6px 2px;box-shadow:0 16px 30px rgba(0,0,0,.6),inset -6px 0 8px -4px rgba(0,0,0,.35)}
+.intro .ser{color:var(--gold);font-weight:700;letter-spacing:.2em;font-size:14px}
+.intro h1{margin:4px 0 2px;font-size:clamp(34px,7vw,52px);line-height:1.1;font-weight:800;letter-spacing:.08em}
+.intro .sub{color:#d8c9ae;font-family:"Shippori Mincho",serif;font-size:18px;letter-spacing:.08em;margin:0}
+.intro p.desc{margin:16px 0 0;max-width:36em;line-height:2}
+.intro .badge{display:inline-block;margin-top:14px;background:var(--shu);color:#fff7ea;border-radius:20px;padding:4px 14px;font-weight:700;font-size:14px}
+@media (max-width:620px){.intro{grid-template-columns:minmax(0,150px) minmax(0,1fr);column-gap:16px;row-gap:12px}.intro img{grid-row:auto}.intro>div{align-self:center}.intro p.desc{grid-column:1/-1;margin-top:4px}.intro .sub{font-size:15px}}
+</style>
+<header class="top">
+  <div class="roof"></div>
+  <div class="wrap">
+    <a class="back" href="./">‹ 店先（本棚）にもどる</a>
+    <div class="intro">
+      <img src="wari.jpg" alt="谷の割付状の表紙">
+      <div>
+        <div class="ser">音声つきコミック</div>
+        <h1>谷の割付状</h1>
+        <p class="sub">天保の名主ものがたり</p>
+        <span class="badge">全五話</span>
+      </div>
+      <p class="desc">江戸時代、幕府の天領だった南相木の谷。毎年秋になると、代官所から年貢の割付状が届きました。冷たい夏と凶作がおそった天保の年、名主の清兵衛と村人たちが支えあって冬を越す、史実をもとにした創作の物語です。</p>
+    </div>
+  </div>
+</header>
+
+<style>
+/* 棚：五つの話 */
+.shop{background:linear-gradient(180deg,#2a1d14,#1c1510);padding:26px 0 30px}
+.shop h2{margin:0;font-size:24px;letter-spacing:.1em;border-bottom:1px solid rgba(226,183,101,.35);padding-bottom:8px}
+.rack{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(170px,46%),1fr));margin-top:16px;background:linear-gradient(180deg,#4a3220,#3a2616);border:10px solid #2c1c10;border-radius:4px;box-shadow:inset 0 10px 30px rgba(0,0,0,.6)}
+.slot{padding:22px 12px 0;display:flex;flex-direction:column;align-items:center}
+.ledge{display:block;width:100%;height:16px;margin-top:-6px;background:linear-gradient(180deg,var(--wood2),var(--wood) 60%,#4a2f19);box-shadow:0 6px 10px rgba(0,0,0,.55);position:relative;z-index:2}
+.book{display:block;width:100%;max-width:200px;text-decoration:none;transform:perspective(700px) rotateX(7deg);transform-origin:bottom center;transition:transform .25s}
+.book:hover,.book:focus-visible{transform:perspective(700px) rotateX(0deg) translateY(-8px)}
+.cover{position:relative;display:block;aspect-ratio:1344/1512;background:#d9ccb0;border-radius:2px 4px 4px 2px;overflow:hidden;box-shadow:0 10px 18px rgba(0,0,0,.6),inset 6px 0 8px -4px rgba(0,0,0,.35)}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.dai{position:absolute;top:8px;left:8px;background:#f6efdf;border:1px solid #b9a77f;padding:8px 4px;writing-mode:vertical-rl;white-space:nowrap;font:800 15px/1.1 "Shippori Mincho",serif;letter-spacing:.08em;color:var(--ink);box-shadow:0 2px 6px rgba(0,0,0,.35)}
+.dai.long{font-size:12.5px;letter-spacing:.02em}
+.dai small{font-size:.7em;font-weight:500;margin-bottom:.4em;color:#5a4a36}
+.cap{display:block;text-align:center;margin:10px 0 14px;font-size:14px;line-height:1.4}
+.cap b{display:block;font:700 16px "Shippori Mincho",serif;letter-spacing:.06em}
+.cap span{font-size:12px;color:#cdbb98}
+/* 準備中の和本 */
+.soon .cover{background:linear-gradient(135deg,#7a3b22,#5a2a18)}
+.soon .cover::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(255,255,255,.04) 0 6px,transparent 6px 12px)}
+.soon .dai{left:auto;right:12px}
+.stamp{position:absolute;left:10px;bottom:10px;border:2px solid var(--shu);color:var(--shu);font:800 14px "Shippori Mincho",serif;padding:3px 8px;border-radius:4px;transform:rotate(-8deg);background:rgba(246,239,223,.9);z-index:1}
+.soon .book{transform:perspective(700px) rotateX(7deg);filter:saturate(.85)}
+footer{background:#140f0b;color:#bfae8e;text-align:center;padding:24px 16px calc(28px + env(safe-area-inset-bottom));font-size:14px}
+footer a{display:inline-block;margin:10px 6px 0;border:1px solid #5a4630;border-radius:24px;padding:10px 20px;text-decoration:none;color:var(--paper)}
+</style>
+<main class="shop">
+  <div class="wrap">
+    <h2>五つの話</h2>
+    <div class="rack" id="rack"></div>
+  </div>
+</main>
+<footer>
+  この物語は、江戸時代の南相木村について確かめられた事実と、天領の村で広く行われていた年貢のしくみをもとにした創作です。登場人物はすべて架空の人物です。<br>
+  作　中島義健<br>
+  <a href="./">‹ 店先（本棚）にもどる</a><a href="https://yoshi0213saku-spec.github.io/roudoku_riaru_hondana/">朗読帖の本棚へ</a>
+</footer>
+
+<script>
+{
+// ── 五つの話：コミックのページ（GitHubのリポジトリ）と表紙 ──
+const BASE='https://yoshi0213saku-spec.github.io/';
+const EPS=[
+  {no:'第一話',title:'割付状の届く日',season:'天保三年　秋',cover:'w1.jpg',url:BASE+'komic_waritsuke1/'},
+  {no:'第二話',title:'冷たい夏',season:'天保四年',cover:'w2.jpg',url:BASE+'komic_waritsuke2/'},
+  {no:'第三話',title:'御影への道',season:'天保四年　秋'},
+  {no:'第四話',title:'峠をこえる炭',season:'天保四年　冬'},
+  {no:'第五話',title:'廻り舞台',season:'天保八年　秋'}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('rack').innerHTML=EPS.map(b=>{
+  const dai=`<span class="dai${b.title.length>5?' long':''}"><small>${esc(b.no)}</small>${esc(b.title)}</span>`;
+  const cap=`<span class="cap"><b>${esc(b.no)}　${esc(b.title)}</b><span>${esc(b.season)}</span></span>`;
+  return b.url
+    ?`<div class="slot"><a class="book" href="${esc(b.url)}"><span class="cover"><img src="${esc(b.cover)}" alt="${esc(b.title)}の表紙" loading="lazy">${dai}</span></a><span class="ledge"></span>${cap}</div>`
+    :`<div class="slot soon"><span class="book" aria-disabled="true"><span class="cover">${dai}<span class="stamp">準備中</span></span></span><span class="ledge"></span>${cap}</div>`;
+}).join('');
+}
+</script>
+</body>
+</html>
